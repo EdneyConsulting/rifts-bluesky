@@ -77,21 +77,21 @@
   {
    "date": "2027-01-08",
    "time_uk": "18:00",
-   "idea": "Boss: the worm",
+   "idea": "Story: one soldier",
    "page": "https://edneyconsulting.github.io/rifts-bluesky/day/2027-01-08.html",
-   "text": "The floor was a lie. Shield up and hope. One of eight lairs in Rifts & Ramparts.\n\nFree open beta for Windows: https://riftsandramparts.itch.io/rifts-and-ramparts\n\n#indiegames #bossfight 🎮",
+   "text": "Best or worst job in the kingdom? Pick up a sword, step into a rift at dusk, land one cut behind the monsters, be home by dawn.\n\nFree open beta for Windows: https://riftsandramparts.itch.io/rifts-and-ramparts\n\n#indiegames #gaming 🎮",
    "media": [
     {
-     "url": "https://edneyconsulting.github.io/rifts-bluesky/media/04-worm-boss.mp4",
+     "url": "https://edneyconsulting.github.io/rifts-bluesky/media/15-one-soldier.mp4",
      "type": "video",
-     "alt": "In a stone crypt the ground shakes, spiked coils burst up around the king and his heroes, he raises a shield, and a giant purple worm rears over them."
+     "alt": "A peasant takes up a sword at the smithy, walks into a purple rift at dusk, steps out behind a pack of monsters, lands one slash, vanishes, and walks home at dawn."
     }
    ],
    "second_post": "The sound effects are ElevenLabs, the music is Suno, and the code and art programs were written by Claude.",
    "if_video_fails": {
-    "url": "https://edneyconsulting.github.io/rifts-bluesky/media/04-worm-boss-still.jpg",
+    "url": "https://edneyconsulting.github.io/rifts-bluesky/media/15-one-soldier-still.jpg",
     "type": "image",
-    "alt": "A still from the clip. In a stone crypt the ground shakes, spiked coils burst up around the king and his heroes, he raises a shield, and a giant purple worm rears over them."
+    "alt": "A still from the clip. A peasant takes up a sword at the smithy, walks into a purple rift at dusk, steps out behind a pack of monsters, lands one slash, vanishes, and walks home at dawn."
    }
   },
   {
@@ -321,21 +321,21 @@
   {
    "date": "2027-01-25",
    "time_uk": "18:00",
-   "idea": "Story: one soldier",
+   "idea": "Boss: the worm",
    "page": "https://edneyconsulting.github.io/rifts-bluesky/day/2027-01-25.html",
-   "text": "Best or worst job in the kingdom? Pick up a sword, step into a rift at dusk, land one cut behind the monsters, be home by dawn.\n\nFree open beta for Windows: https://riftsandramparts.itch.io/rifts-and-ramparts\n\n#indiegames #gaming 🎮",
+   "text": "The floor was a lie. Shield up and hope. One of eight lairs in Rifts & Ramparts.\n\nFree open beta for Windows: https://riftsandramparts.itch.io/rifts-and-ramparts\n\n#indiegames #bossfight 🎮",
    "media": [
     {
-     "url": "https://edneyconsulting.github.io/rifts-bluesky/media/15-one-soldier.mp4",
+     "url": "https://edneyconsulting.github.io/rifts-bluesky/media/04-worm-boss.mp4",
      "type": "video",
-     "alt": "A peasant takes up a sword at the smithy, walks into a purple rift at dusk, steps out behind a pack of monsters, lands one slash, vanishes, and walks home at dawn."
+     "alt": "In a stone crypt the ground shakes, spiked coils burst up around the king and his heroes, he raises a shield, and a giant purple worm rears over them."
     }
    ],
    "second_post": "The sound effects are ElevenLabs, the music is Suno, and the code and art programs were written by Claude.",
    "if_video_fails": {
-    "url": "https://edneyconsulting.github.io/rifts-bluesky/media/15-one-soldier-still.jpg",
+    "url": "https://edneyconsulting.github.io/rifts-bluesky/media/04-worm-boss-still.jpg",
     "type": "image",
-    "alt": "A still from the clip. A peasant takes up a sword at the smithy, walks into a purple rift at dusk, steps out behind a pack of monsters, lands one slash, vanishes, and walks home at dawn."
+    "alt": "A still from the clip. In a stone crypt the ground shakes, spiked coils burst up around the king and his heroes, he raises a shield, and a giant purple worm rears over them."
    }
   },
   {
