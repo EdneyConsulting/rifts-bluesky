@@ -1,0 +1,20 @@
+
+:root{--night:#141229;--panel:#1e1b3a;--line:#3a3563;--ink:#f1eefb;--soft:#b9b2d8;--gold:#f3d68a;--rift:#ff8df0}
+*{box-sizing:border-box}
+body{margin:0;background:var(--night);color:var(--ink);font:17px/1.6 "Segoe UI",system-ui,-apple-system,Roboto,sans-serif}
+main{max-width:46rem;margin:0 auto;padding:2.5rem 1.25rem 5rem}
+h1,h2,.brand{font-family:Bahnschrift,"DIN Alternate","Barlow Semi Condensed","Segoe UI",sans-serif;font-weight:600;line-height:1.2;text-wrap:balance}
+h1{font-size:2rem;margin:.25rem 0 .5rem}
+h2{font-size:1.3rem;margin:2.5rem 0 .6rem;color:var(--gold)}
+.brand{color:var(--gold);letter-spacing:.14em;font-size:.95rem;margin:0}
+a{color:var(--gold)}a:focus-visible,button:focus-visible{outline:3px solid var(--rift);outline-offset:2px}
+.soft{color:var(--soft)}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:1rem 1.1rem;margin:.5rem 0;font:inherit}
+.item{border-top:1px solid var(--line);padding:1.1rem 0}
+video,img{display:block;max-width:100%;max-height:26rem;border-radius:8px;margin:.7rem 0;background:#000}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+.wrap{overflow-x:auto}
+th,td{text-align:left;padding:.55rem .8rem .55rem 0;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--soft);font-weight:600}td:first-child{white-space:nowrap}
+button{font:inherit;font-weight:600;background:var(--gold);color:#1b1730;border:0;border-radius:6px;padding:.45rem .9rem;cursor:pointer}
+li{margin:.35rem 0}nav{margin-top:3rem;display:flex;gap:1.5rem;flex-wrap:wrap}
